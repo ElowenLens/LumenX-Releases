@@ -1,0 +1,5 @@
+{
+  "key_id": "prod-2026-01",
+  "payload": "{\"generated_at\":\"2026-12-25T05:46:10Z\",\"min_supported_version\":null,\"releases\":[{\"assets\":[{\"name\":\"LumenX_Setup_2.17.1125.exe\",\"platform\":\"windows-x64\",\"sha256\":\"9ebb5fb8634d2ade058845c4255becd1ef4b9cb2da83e1774f4fdff6f3c8dbb8\",\"size\":100213957}],\"build\":1854,\"notes\":\"LumenX 2.17.1125（build 1854）基线版本\\n\\n- 这是首个启用自动更新机制的基线版本：安装包与签名版本清单统一由 GitHub 发布。\\n- 本版本尚未内置应用内检查更新界面；后续版本将陆续提供检查更新、下载校验与静默安装升级。\",\"prerelease\":false,\"published_at\":\"2026-12-25T05:46:10Z\",\"sources\":[\"https://github.com/ElowenLens/LumenX-Releases/releases/download/v2.17.1125/LumenX_Setup_2.17.1125.exe\"],\"tag\":\"v2.17.1125\",\"version\":\"2.17.1125\",\"yanked\":false}],\"schema\":1,\"serial\":1,\"yanked_versions\":[]}",
+  "signature": "e4e5ecdea3dcf20d917eec83e4d2495df27a14b41a813bdcf7cf05ff08a0a7e25dfff958e673399bf3dcb35c79e496661e0249a1d03957d66e0e26e3f13a6f06"
+}
